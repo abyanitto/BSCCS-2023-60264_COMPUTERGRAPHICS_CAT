@@ -89,7 +89,7 @@ All pipelines were designed based on this layout to ensure proper alignment with
 
 ### Ground Floor Plan
 
-![Ground Floor Layout](image\GroundFloor.png)
+![Ground Floor Layout](image/GroundFloor.png)
 
 ## 1. Electrical Power Distribution
 
@@ -110,7 +110,7 @@ This system ensures that electricity is distributed efficiently across the build
 
 ### Electrical Distribution Layout
 
-![Electrical System](image\Electricity.png)
+![Electrical System](image/Electricity.png)
 
 ---
 
@@ -129,11 +129,11 @@ The pipeline structure reflects typical Commercial plumbing distribution systems
 
 ### Water Plumbing
 
-![Plumbing drainage](image\Plumbing(drainage).png")
+![Plumbing drainage](image/Plumbing(drainage).png)
 
 ### Water Supply Pipeline
 
-![Water Supply System](image\WaterSupply.png)
+![Water Supply System](image/WaterSupply.png)
 
 ---
 
@@ -154,7 +154,7 @@ This pipeline demonstrates how network infrastructure can be planned alongside o
 
 ### Network Infrastructure
 
-![WiFi Network Layout](image\WIFIANDNETWORK.png)
+![WiFi Network Layout](image/WIFIANDNETWORK.png)
 
 
 ---
@@ -190,3 +190,4 @@ Future improvements could include:
 # Author
 
 Project developed as part of an academic technical submission.
+
